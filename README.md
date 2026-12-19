@@ -75,9 +75,4 @@ Bunun için `Result`, `DataResult`, `SuccessDataResult`, `ErrorResult` gibi sın
    ```
 4. Swagger arayüzünü açın: <http://localhost:8080/swagger-ui/index.html>
 
-## Sıradaki adımlar
 
-- `ProductDao`'da hazır olan arama metotları (kategoriye göre, adında geçen, adıyla başlayan vb.) için controller uç noktaları eklemek
-- Silme işlemlerinde kaydın var olup olmadığını kontrol etmek
-- Ürün eklerken alan doğrulaması yapmak
-- Kategoriler için ayrı servis ve controller yazmak
